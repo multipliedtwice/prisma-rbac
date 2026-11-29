@@ -1,4 +1,4 @@
-import { RBACError } from ".";
+import type { RBACError } from ".";
 
 export type CRUDOperations = "create" | "update" | "delete" | "read";
 
